@@ -1133,7 +1133,7 @@ Primary data use **purposive sampling**. The client interview will include the p
 
 ## Data Wrangling (Import, Cleaning, Transformation)
 
-### Google Analytics 4 (GA4) Data Wrangling — AO2
+### Google Analytics 4 (GA4) Data Wrangling — AO2 (Kevin Bachez)
 
 For AO2, data wrangling will involve preparing Google Analytics 4 (GA4) website data for descriptive analysis of traffic acquisition, engagement, and conversion-related activity. The objective is to create a consistent and reliable dataset that can be used to evaluate Wellness Ranch's digital marketing performance.
 
@@ -1184,7 +1184,7 @@ GA4 data are available through platform reports and the project's configured Big
 
 Initial checks have already been completed. The `generate_lead` event was tested in GA4 DebugView by submitting the contact form, which correctly recorded a `form_start` event followed by a `generate_lead` event with the parameters `event_action = Submitted`, `event_label = Page Name: Contact; Form Name: Contacts 9`, and the contact page URL. Page views, scrolls, and engagement events were also confirmed. `generate_lead` is marked as a key event, while `close_convert_lead` and `qualify_lead` are marked but receive no data, and no donation event exists yet. The initial reports also show 32 sessions (3.55%) with an unassigned campaign value, which will be reviewed during cleaning. Because team testing sessions were recorded during this period, the baseline review will document their potential effect. Testing activity will be separated where identifiable in the available data; otherwise, it will remain a stated limitation. Later activation of internal traffic filters will not be treated as a correction to historical reports.
 
-#### Google Analytics 4 (GA4) Data Collection — AO2
+#### Google Analytics 4 (GA4) Data Collection — AO2 (Kevin Bachez)
 
 For AO2, website behavioral data will be collected from Wellness Ranch Equine Assisted Therapy's Google Analytics 4 (GA4) property. The purpose is to evaluate how visitors discover the organization's website, interact with its content, and complete actions that support its marketing objectives.
 
@@ -1503,100 +1503,90 @@ The primary outcomes for AO1 are a prioritized page list, a documented organic s
 
 #### Method Used
 
-AO2 will use a quantitative, descriptive, and observational research approach to examine website acquisition, engagement, and conversion-related activity for Wellness Ranch Equine Assisted Therapy. The primary data source will be Google Analytics 4 (GA4), supplemented by Google Search Console where relevant.
+AO2 will use a quantitative, descriptive, and observational approach built on a validation-first measurement plan. Google Analytics 4 (GA4) is the primary data source. It is supplemented by Google Search Console, the project's GA4 BigQuery export, and records from the external platforms where many outcomes are completed: JotForm for waitlist and volunteer applications, and Zeffy and GoFundMe for donations [@wrWaitlist; @wrZeffy; @wrGofundme]. The analysis follows three phases.
 
-The analysis will consist of three phases.
+**Phase 1: Configuration Audit and Event Validation (Fall 2026)**
 
-**Phase 1: GA4 Configuration and Event Validation (Fall 2026)**
+During Fall 2026, the team obtained access to Wellness Ranch's GA4 property and tested its implementation on the Wix website using GA4 Realtime, DebugView, and Google Tag Assistant. Testing confirmed that `page_view`, `user_engagement`, form-related interactions, and the `generate_lead` event are recorded, and the key-event configuration was reviewed and corrected.
 
-During Fall 2026, the project obtained access to Wellness Ranch's existing GA4 property and began evaluating its implementation on the Wix website.
+The remaining validation work will:
 
-Initial testing was conducted using GA4 Realtime, DebugView, and Google Tag Assistant. This process confirmed the observation of standard events, including `page_view` and `user_engagement`, as well as form-related interactions and the `generate_lead` event.
+- Confirm which form submissions trigger `generate_lead` and that the event fires once, only after a successful submission.
+- Configure and test a donation-link click event that records outbound clicks to the donation platform, and a phone-click event where phone links exist.
+- Remove or document the key events that receive no data (`close_convert_lead` and `qualify_lead`).
+- Confirm that internal traffic rules are active and log all controlled tests by date and time.
+- Complete a privacy review confirming that no event parameter, page URL, or form field passes personal or health-related information to GA4 [@googlePII2026].
 
-The team also reviewed the configuration of key events to improve alignment with the organization's marketing objectives.
+Results will be recorded in a **measurement matrix** that lists each KPI with its organizational objective, event definition, data source, outcome level (@tbl-ao2-measures), and validation status. Each measure will be classified as **Verified**, **Partially Verified**, or **Not Measurable in GA4**. The evidence for each check will be recorded with the checklist in Appendix B.
 
-Although these events were observed in GA4, further testing will determine whether they consistently represent successfully completed actions.
+**Phase 2: Shared Conventions and Baseline Measurement (Fall 2026–Spring 2027)**
 
-**Phase 2: Data Collection and Descriptive Analysis (Fall 2026–Spring 2027)**
+AO2 will set the measurement conventions used by the other three objectives:
 
-GA4 reports will be used to examine website performance across acquisition channels, landing pages, engagement metrics, and validated key events.
+- **Campaign tracking:** UTM naming rules for AO4's outreach links and partner traffic (lowercase values, consistent source and medium names, and dated campaign names such as `2026-12_givingtuesday`). Every tagged link will be tested before launch.
+- **Paid search separation:** paid traffic from AO3 will be reported separately from organic traffic, and the team will document which validated key events are shared with Google Ads as conversions.
+- **Query groupings:** branded and non-branded definitions consistent with AO1's keyword list.
+- **Implementation log:** dated records of every website change, tracking fix, campaign launch, and confirmed Google algorithm update.
 
-The analysis will include descriptive statistics such as event counts, sessions, engagement rates, and session key-event rates.
+The Fall 2026 baseline will run from October 8, 2026, through the day before AO1 logs its first website change. Baseline reporting will describe sessions, engaged sessions, engagement rate, average engagement time, and session key-event rates by source and medium, landing page, and device. Every rate will be reported with its raw count and denominator.
 
-Traffic sources will be compared to identify differences in engagement and meaningful website interactions. Google Search Console may provide complementary information about organic search impressions, clicks, and search queries.
+Because completed inquiries and donations occur off-site, AO2 will reconcile GA4 outbound clicks with each platform's own records weekly, by date, and document any differences. Matching dates will be used to describe trends, not to attribute a donation or submission to a particular website session.
 
-Because donations are the client's primary website conversion priority, completed donations will be analyzed separately from preliminary interactions, such as donation-button clicks.
+**Phase 3: Comparison and Reporting (Spring–Summer 2027)**
 
-**Phase 3: Performance Evaluation and Reporting (Spring 2027)**
+After AO1, AO3, and AO4 implement their changes, AO2 will compare shared KPIs across equal-length periods before and after each documented change, noting seasonal events such as Giving Tuesday and year-end giving. Differences will be described as associations rather than effects. Low traffic volume, off-site completions, and concurrent marketing activity rule out attribution modeling and causal claims at this stage [@liKannan2014; @gordon2019].
 
-Following selected website, SEO, and digital marketing improvements, the project will compare available baseline performance data with subsequent reporting periods.
-
-The analysis will examine changes in website traffic, engagement, validated inquiry events, and completed donations where reliable tracking is available.
-
-These comparisons will be descriptive rather than causal because website performance may also be influenced by seasonality, changes in traffic sources, external events, and other marketing activities.
-
-The results will be summarized in a reporting framework that identifies the most relevant KPIs, documents data limitations, and provides recommendations for future monitoring.
-
-The objective is to establish a sustainable analytics measurement process that Wellness Ranch can continue using after the capstone project concludes.
+Results will be summarized in a Looker Studio dashboard and a written measurement guide covering KPI definitions, the measurement matrix, UTM rules, and a reporting routine that Wellness Ranch can maintain after the capstone ends.
 
 #### Alignment with Research Questions
 
 | Research Question | Method | Expected Output |
 |---|---|---|
-| RQ2.1: Measurement reliability | Audit event configuration and conduct controlled tests using DebugView, Realtime, and Tag Assistant | Event validation log identifying verified events, tracking gaps, and implementation dates |
+| RQ2.1: Measurement reliability | Configuration audit and controlled tests using DebugView, Realtime, and Tag Assistant | Measurement matrix and event validation log with verified events, tracking gaps, and implementation dates |
 | RQ2.2: Differences across sources and pages | Compare sessions, engagement, and validated inquiry outcomes by traffic source and landing page | Descriptive tables reporting counts, rates, denominators, and reporting periods |
-| RQ2.3: Donation measurement limitations | Review donation-link tracking and the availability of verified donation records | Separate reporting of donation-link clicks and confirmed donations, with attribution limitations |
-| RQ2.4: Changes following implementation | Compare shared KPIs across comparable periods around documented changes | Before-and-after summaries with implementation dates and limitations |
+| RQ2.3: Donation measurement limitations | Test donation-link tracking and reconcile GA4 clicks with donation-platform records | Separate reporting of donation-link clicks and confirmed donations, with attribution limitations |
+| RQ2.4: Changes following implementation | Compare shared KPIs across equal-length periods around documented changes | Before-and-after summaries with implementation dates and limitations |
 
 Analyses will use only available, verified measures. Small counts, changes in tracking, unequal reporting coverage, and concurrent marketing activities will be disclosed when interpreting comparisons.
 
 #### Justification for the Method
 
-A quantitative, descriptive, and observational approach is appropriate for AO2 because the objective is to understand how website visitors interact with Wellness Ranch Equine Assisted Therapy's digital content and whether those interactions support the organization's marketing goals.
+A validation-first, descriptive approach is appropriate because AO2's purpose is to make Wellness Ranch's website outcomes measurable and trustworthy before they are used to judge the other objectives. Research on web analytics in practice shows that collecting data does not create value on its own. Analytics becomes useful when metrics are tied to explicit objectives and the organization has the capacity to use them [@jarvinenKarjaluoto2015]. Nonprofit research similarly finds that using a broader range of performance measures is associated with more effective strategic decision making [@leRouxWright2010]. The measurement matrix applies both findings by linking each KPI to an organizational objective and reporting only measures that have been verified.
 
-Google Analytics 4 (GA4) provides an event-based measurement system that allows website activity to be examined through measurable indicators such as users, sessions, traffic sources, engagement rates, and key events. These measures are appropriate for identifying patterns in website performance without requiring direct interaction with website visitors.
+The method also follows customer journey theory, discussed in Chapter 2. Visitors reach Wellness Ranch through different touchpoints and for different reasons, and they often move across channels before acting [@lemonVerhoef2016; @verhoef2015]. Organizing measures into acquisition, engagement, and outcome layers, and reporting results by source and landing page, reflects these stages of the journey. It also separates prospective clients, families, and donors by the actions they take rather than by assumptions about who they are.
 
-The selected method also aligns with the Customer Decision Journey framework discussed in Chapter 2. Visitors may interact with Wellness Ranch through multiple digital touchpoints before submitting an inquiry or making a donation. Examining acquisition channels, engagement, and conversion-related behavior provides a practical way to evaluate different stages of this journey.
+The method is descriptive rather than causal for three reasons. First, last-click channel reports can misstate each channel's contribution when earlier touchpoints influence later visits [@liKannan2014]. Second, observational comparisons of marketing activity often fail to match the results of randomized experiments [@gordon2019; @goldenHorton2021]. Third, many of Wellness Ranch's most important outcomes are completed on external platforms that GA4 cannot observe. Reconciling platform records with GA4 clicks, rather than estimating conversions, keeps the reporting accurate.
 
-Descriptive analysis is particularly appropriate because the project is establishing a reliable analytics baseline rather than testing a controlled experiment. Comparing website performance before and after digital marketing improvements may identify changes in engagement and conversions, but these differences cannot automatically be attributed to individual marketing interventions.
+GA4's engagement definition is mechanical: a session counts as engaged if it lasts longer than 10 seconds, includes a key event, or includes at least two page views [@googleEngagement2026]. Engagement rate is therefore used to compare pages and channels, not as evidence of intent to seek services or donate.
 
-GA4 also provides a practical and sustainable measurement solution for Wellness Ranch. Because the organization already has access to the platform, the team can develop reporting procedures without requiring a new paid analytics system.
-
-However, the method has limitations. Tracking restrictions, user consent settings, event configuration errors, and incomplete historical data may influence the accuracy of reported metrics. Furthermore, GA4 cannot independently determine individual visitor motivations or establish whether a website interaction resulted in a completed therapy appointment.
-
-For these reasons, the analysis will prioritize validated events, clearly defined KPIs, and transparent reporting of data limitations.
-
-Overall, the selected method is appropriate because it connects measurable website activity with Wellness Ranch's organizational priorities while providing a practical foundation for future digital marketing evaluation.
-
+Finally, the approach is practical and sustainable. Wellness Ranch already has GA4 and Search Console, so the reporting process requires no new paid tools. Because Google prohibits sending personally identifiable information to Google Analytics [@googlePII2026], and visitors to a mental-health provider may enter sensitive details into forms, the privacy review is a required part of the method rather than an optional step.
 
 #### Variables
 
-AO2 will examine website acquisition, engagement, and conversion-related variables collected through Google Analytics 4 (GA4).
-
-The primary variables are summarized below.
+AO2 examines acquisition, engagement, and outcome variables from GA4, supplemented by external platform records.
 
 | Variable | Measurement | Purpose |
 |---|---|---|
 | Total Users | Number of distinct users reported by GA4 | Evaluate website audience size |
 | Sessions | Number of recorded website sessions | Measure overall website activity |
-| Session Source/Medium | GA4 traffic acquisition classification | Identify where visitors originate |
+| Session Source/Medium | GA4 traffic acquisition classification, including UTM values | Identify where visitors originate |
 | Landing Page | First page visited during a session | Compare entry-page performance |
 | Device Category | Desktop, mobile, or tablet | Examine engagement across devices |
-| Engaged Sessions | Number of sessions meeting GA4 engagement criteria | Measure meaningful website engagement |
-| Engagement Rate | Engaged sessions divided by total sessions | Evaluate engagement performance |
-| Average Engagement Time | GA4-reported average engagement time | Assess active website interaction |
-| Event Count | Number of occurrences of selected events | Evaluate website interactions |
-| Key Event Count | Number of occurrences of designated key events | Measure important website actions |
-| Inquiry Session Key Event Rate | Percentage of sessions containing a validated inquiry event | Evaluate inquiry performance |
-| Completed Donations | Number of verified completed donation transactions, if available | Measure fundraising outcomes |
+| Engaged Sessions | Sessions meeting GA4 engagement criteria | Measure website engagement |
+| Engagement Rate | Engaged sessions divided by total sessions | Compare engagement across pages and channels |
+| Average Engagement Time | GA4-reported average engagement time per session | Assess active website interaction |
+| Event Count | Occurrences of selected events | Evaluate website interactions |
+| Form Starts | Sessions in which a visitor began a form | Intermediate signal of inquiry interest |
+| Validated Inquiry Submissions | `generate_lead` events confirmed to follow a successful submission | Measure the secondary organizational outcome |
+| Inquiry Session Key-Event Rate | Sessions with a validated inquiry event divided by total sessions | Evaluate inquiry performance |
+| Phone Clicks | Clicks on phone links, where tracked | Intermediate signal of inquiry interest |
+| Donation-Link Clicks | Outbound clicks to the donation platform | Intermediate signal of donation interest |
+| Completed Donations | Verified transactions from donation-platform records | Measure the primary organizational outcome |
+| Off-Site Form Submissions | Completed JotForm submissions from platform records | Capture inquiries completed outside GA4 |
 
-The main variables of interest are engagement rate, validated inquiry activity, and completed donations where reliable measurement is available.
+The main variables of interest are validated inquiry submissions, completed donations, and engagement rate. Traffic source, landing page, device category, and reporting period serve as comparison dimensions.
 
-Traffic sources, landing pages, device categories, and reporting periods will be used as comparison dimensions to identify differences in website performance.
-
-The analysis will distinguish observed interactions from confirmed organizational outcomes. For example, a donation-button click will not be interpreted as a completed donation, and a form-start event will not be interpreted as a successfully submitted inquiry.
-
-Variables will be included in the final analysis only when the relevant GA4 data are available and sufficiently validated.
+Observed interactions will be kept separate from confirmed organizational outcomes. A donation-link click will not be interpreted as a completed donation, and a form start will not be interpreted as a submitted inquiry. Variables will be included in the final analysis only when the relevant data are available and validated.
 
 ### AO3. Google Ad Grants Campaign Development and Optimization (Brian Vuong)
 
@@ -1773,7 +1763,7 @@ This project does not use a respondent survey. It uses digital platform data, st
 
 Responses will be documented with the consultation date and used to refine the implementation and measurement plans. Sensitive client health information and identifiable donor records will not be requested.
 
-## Appendix B: AO2 Measurement and Validation Checklist
+## Appendix B: AO2 Measurement and Validation Checklist (Kevin Bachez)
 
 This checklist documents the review of website analytics and conversion tracking. It is a data collection instrument, not a respondent survey. Validation results will be recorded separately; inclusion here does not indicate that a check has been completed.
 
