@@ -354,7 +354,7 @@ Until these details are confirmed, the project should avoid publishing unsupport
 
 ### Current Marketing Channels
 
-The confirmed channel mix includes the website, organic and local search, Instagram, directory listings such as the Rancho Cucamonga Chamber of Commerce [@wrChamber], referrals from community and educational partners, and third-party fundraising pages on GoFundMe and Zeffy [@wrGofundme; @wrZeffy]. Instagram is currently the largest source of website traffic, producing 52% of sessions in the first week of GA4 tracking (see Chapter 3). Google Ad Grants search advertising is planned pending approval (AO3), and email has not been confirmed as an active channel. The website is the central owned channel because it provides information about services, mission, donations, and contact options [@wellnessranch2026].
+The confirmed channel mix includes the website, organic and local search, Instagram, directory listings such as the Rancho Cucamonga Chamber of Commerce [@wrChamber], referrals from community and educational partners, and third-party fundraising pages on GoFundMe and Zeffy [@wrGofundme; @wrZeffy]. Organic social, mainly Instagram, produced 35% of sessions from October 8 to November 29, 2026, nearly tied with organic search (36%) as the largest source of website traffic (see Chapter 3). Google Ad Grants search advertising is planned pending approval (AO3), and email has not been confirmed as an active channel. The website is the central owned channel because it provides information about services, mission, donations, and contact options [@wellnessranch2026].
 
 ### Current Integrated Marketing Communications
 
@@ -384,7 +384,7 @@ Email marketing has not yet been documented as a formal program. If the organiza
 
 #### Social Media Posting
 
-Instagram is Wellness Ranch's most active social platform and its largest source of website traffic, producing 52% of sessions in the first week of GA4 tracking (see Chapter 3). Posting frequency, ownership, and link tagging have not yet been documented. AO4 will audit existing posts, and AO2's UTM conventions will tag campaign links going forward. Content should protect client privacy and avoid using sensitive stories or images without appropriate consent.
+Organic social, mainly Instagram, produced 35% of sessions from October 8 to November 29, 2026, nearly tied with organic search (36%) as the largest source of website traffic (see Chapter 3). Posting frequency, ownership, and link tagging have not yet been documented. AO4 will audit existing posts, and AO2's UTM conventions will tag campaign links going forward. Content should protect client privacy and avoid using sensitive stories or images without appropriate consent.
 
 #### Paid Search Advertising
 
@@ -526,7 +526,7 @@ No public evidence of an email newsletter program was found for any competitor. 
 
 #### Social Media Posting
 
-Competitors' public nonprofit profiles do not list social media accounts [@qohIdealist; @trinityKfrog2025], so their activity will be measured directly during the audit. Wellness Ranch's Instagram is already its strongest digital channel, producing 52% of website sessions in its first week of GA4 tracking (see Chapter 3).
+Competitors' public nonprofit profiles do not list social media accounts [@qohIdealist; @trinityKfrog2025], so their activity will be measured directly during the audit. Wellness Ranch's organic social channels, mainly Instagram, already produced 35% of website sessions from October 8 to November 29, 2026 (see Chapter 3).
 
 #### Paid Search Advertising
 
@@ -546,7 +546,7 @@ Competitors rely on third-party platforms to accept donations and sell tickets. 
 
 #### Mobile Application
 
-No competitor offers a mobile application, and none is needed at this scale. Mobile-friendly websites matter more. Wellness Ranch's GA4 data show that about 88% of its visitors use mobile devices (see Chapter 3).
+No competitor offers a mobile application, and none is needed at this scale. Mobile-friendly websites matter more. Wellness Ranch's GA4 data show that about 76% of its visitors use mobile devices (see Chapter 3).
 
 #### Affiliate Marketing
 
@@ -715,7 +715,7 @@ This analysis also supports AO2 by identifying the types of website interactions
 
 Wellness Ranch holds the clearest mental-health positioning among local equine-assisted providers. It is the only organization identified in the Rancho Cucamonga and western San Bernardino County area that offers equine-assisted psychotherapy to children, adults, couples, families, veterans, and first responders, and its services are delivered by licensed clinicians [@wrGuidestar]. Its trauma-informed approach, insurance and sliding-scale options, and internship program give it both a service role and a community-education role (Section 2.1).
 
-The organization also has a working digital base to build on. Instagram already drives most website traffic, producing 52% of sessions in the first week of GA4 tracking (see Chapter 3). GA4 is installed and recording page, engagement, and form events after Fall 2026 validation (Section 2.7). The website runs on Wix, which the project team can edit directly, so improvements do not depend on an outside developer.
+The organization also has a working digital base to build on. Organic social and organic search together produce about 71% of website sessions (see Chapter 3). GA4 is installed and recording page, engagement, and form events after Fall 2026 validation (Section 2.7). The website runs on Wix, which the project team can edit directly, so improvements do not depend on an outside developer.
 
 ### Weaknesses
 
@@ -867,7 +867,7 @@ The evidence gathered so far is sufficient to select the framework and define th
 
 The theoretical sources are strong but come from different settings than Wellness Ranch. The customer journey and omnichannel sources are influential conceptual articles in leading marketing journals [@lemonVerhoef2016; @verhoef2015], and they are used here as organizing frameworks rather than as evidence of effect sizes. The web analytics evidence comes from case studies of business-to-business firms [@jarvinenKarjaluoto2015], and the attribution and measurement studies use large commercial datasets [@liKannan2014; @gordon2019]. Only the nonprofit performance-measurement study involves organizations similar to Wellness Ranch [@leRouxWright2010], and it examines decision making generally rather than digital analytics. No peer-reviewed study was found that evaluates analytics validation for a small nonprofit or mental-health provider website. The GA4 definitions come from Google's own documentation, which describes how the platform works but not whether its measures are valid for this setting.
 
-On the data side, Fall 2026 testing with GA4 Realtime, DebugView, and Google Tag Assistant confirmed that `page_view` and `user_engagement` events, form-related interactions, and the `generate_lead` event are being recorded, and the key-event configuration was reviewed and corrected. These tests show that data are being collected, not that each event represents a completed outcome. Three gaps remain. First, it has not been confirmed which form submissions trigger `generate_lead`, and submissions completed on JotForm are not visible in GA4. Second, completed donations occur on external platforms, the official donation platform has not been confirmed, and the Zeffy profile appears unclaimed [@wrZeffy], so donation outcomes currently depend on records outside GA4. Third, the property's reliable history is short. Early figures, such as Instagram producing 52% of sessions and about 88% of visitors using mobile devices (see Chapter 3), come from a brief period with small counts and should be treated as descriptive starting points rather than stable patterns.
+On the data side, Fall 2026 testing with GA4 Realtime, DebugView, and Google Tag Assistant confirmed that `page_view` and `user_engagement` events, form-related interactions, and the `generate_lead` event are being recorded, and the key-event configuration was reviewed and corrected. These tests show that data are being collected, not that each event represents a completed outcome. Three gaps remain. First, it has not been confirmed which form submissions trigger `generate_lead`, and submissions completed on JotForm are not visible in GA4. Second, completed donations occur on external platforms, the official donation platform has not been confirmed, and the Zeffy profile appears unclaimed [@wrZeffy], so donation outcomes currently depend on records outside GA4. Third, the property's reliable history is short. Early figures, such as organic social producing 35% of sessions and about 76% of visitors using mobile devices (see Chapter 3), come from a brief period with small counts and should be treated as descriptive starting points rather than stable patterns.
 
 #### Need for Additional Analysis
 
@@ -1034,7 +1034,7 @@ RQ4.3 and RQ4.4 will be answered descriptively, since a single campaign for one 
 
 The gathered information is sufficient to select the frameworks and design the campaign, but not to complete the analysis. Most of the core evidence is strong. The giving, storytelling, and social media studies are peer-reviewed and published in leading journals [@bekkersWiepking2011; @small2007; @greenBrock2000; @lovejoySaxton2012; @bhatiMcDonnell2020]. The consumer decision journey comes from a practitioner publication rather than a peer-reviewed journal [@court2009], and the hierarchy of effects is an older model [@lavidgeSteiner1961], so both are used as organizing frameworks rather than as evidence of effect sizes. The research also comes from contexts that differ from Wellness Ranch: laboratory studies, large charities, and Twitter data, not small mental-health nonprofits where client privacy limits which stories can be told.
 
-Initial data about Wellness Ranch's own outreach show both opportunities and gaps. Instagram produced 52% of website sessions in the first week of GA4 tracking (see Chapter 3), which makes it the likely primary outreach channel. Donations are processed through third-party platforms. The organization's main GoFundMe campaign had raised $805 from 8 donors toward an $80,000 rebuilding goal [@wrGofundme], and its Zeffy profile appears unclaimed, with placeholder events [@wrZeffy]. Because these platforms sit outside the website, completed gifts may not be trackable in GA4. Several facts are still unconfirmed: whether an email list exists, which donation platform is official, whether past donation records are available, and which stories, images, and impact figures the client will approve. For these reasons, client input and primary campaign data will be needed.
+Initial data about Wellness Ranch's own outreach show both opportunities and gaps. Organic social, mainly Instagram, produced 35% of website sessions from October 8 to November 29, 2026 (see Chapter 3), which makes it the likely primary outreach channel. Donations are processed through third-party platforms. The organization's main GoFundMe campaign had raised $805 from 8 donors toward an $80,000 rebuilding goal [@wrGofundme], and its Zeffy profile appears unclaimed, with placeholder events [@wrZeffy]. Because these platforms sit outside the website, completed gifts may not be trackable in GA4. Several facts are still unconfirmed: whether an email list exists, which donation platform is official, whether past donation records are available, and which stories, images, and impact figures the client will approve. For these reasons, client input and primary campaign data will be needed.
 
 #### Need for Additional Analysis
 
@@ -1252,87 +1252,91 @@ Data cleaning, joining, analysis, and visualization will be done in R using `tid
 
 ## Sample Characteristics
 
-Because this project uses website and platform analytics rather than a survey, the sample is described by traffic, device, page, and audience characteristics instead of individual respondents. Demographic categories such as education, income, and occupation are not available from these sources and are not included. @tbl-sample summarizes the initial GA4 snapshot. These figures will be updated with the full Fall 2026 baseline once more data are collected.
+Because this project uses website and platform analytics rather than a survey, the sample is described by traffic, device, page, and event characteristics instead of individual respondents. Demographic categories such as education, income, and occupation are not available from these sources and are not included. @tbl-sample summarizes GA4 data from the first 53 days of collection. These figures will form the basis of the Fall 2026 baseline, which ends the day before AO1 logs its first website change.
 
-Search Console performance, indexed-page counts, social media audience size, and email list size are not included in this initial GA4 snapshot. These measures will be reported separately after the relevant platform access, reporting periods, and exports have been verified.
+Search Console performance, indexed-page counts, social media audience size, and email list size are not included here. They will be reported separately after platform access, reporting periods, and exports have been verified.
 
 | Characteristic | Value | Source |
 |---|---|---|
-| Reporting window | October 8–15, 2026 (8 days) | GA4 |
-| Active users | 764 | GA4 |
-| New users | 760 (99.5%) | GA4 |
-| Sessions | 902 | GA4 |
-| Engaged sessions | 634 | GA4 |
-| Engagement rate | 70.29% | GA4 |
-| Average engagement time per session | 36 seconds | GA4 |
-| Page views | 1,674 (2.19 per active user) | GA4 |
-| Total events | 5,405 | GA4 |
-| Key events (contact form submissions) | 0 | GA4 |
-| Completed donations tracked | Not yet measurable | GA4 |
+| Reporting window | October 8 – November 29, 2026 (53 days) | GA4 |
+| Total users | 1,480 | GA4 |
+| New users | 1,473 | GA4 |
+| Returning users | 194 | GA4 |
+| Sessions | 1,882 | GA4 |
+| Engaged sessions | 1,258 | GA4 |
+| Engagement rate | 66.84% | GA4 |
+| Average engagement time per session | 47 seconds | GA4 |
+| Page views | 3,923 (2.65 per user) | GA4 |
+| Total events | 11,785 | GA4 |
+| Key events | 16 (pending validation) | GA4 |
+| `generate_lead` events | 43 (pending validation) | GA4 |
+| Donation-link clicks (`donate_click`) | 1 | GA4 |
+| Completed donations | Not measurable in GA4 | Donation platform records |
 
-: Initial sample characteristics (GA4 snapshot, October 8–15, 2026) {#tbl-sample}
+: Sample characteristics (GA4, October 8 – November 29, 2026) {#tbl-sample}
 
-The initial snapshot reports 760 new users and 764 active users. These metrics should not be interpreted as proof that nearly all visitors were encountering Wellness Ranch for the first time, because analytics identifiers and the recent tracking setup affect how users are classified. Sessions were also concentrated early in the reporting window. A longer observation period and a review of campaign and testing activity are needed before treating this snapshot as representative of typical website performance.
+New and returning users overlap in GA4, because a user who first visits during the period and comes back is counted in both groups, so the two rows do not add up to total users. The high share of new users mainly reflects that tracking began on October 8 and should not be read as proof that nearly every visitor was unfamiliar with Wellness Ranch. The window also ends on the export date, so November 29 is a partial day.
 
 ### Age and Gender
 
-Age and gender data were not available in the initial snapshot. GA4 reports demographics only when Google signals is enabled and enough users are present, and small websites often fall below Google's privacy thresholds. GA4 also recorded the user property `non_personalized_ads = 1`, which limits the data available for advertising and demographic reporting. If demographic data become available in the full baseline, they will be reported by age group and gender. Otherwise, the limitation will be documented, and demographics will not be estimated from other sources.
+Age and gender data were not available. GA4 reports demographics only when Google signals is enabled and enough users are present, and small websites often fall below Google's privacy thresholds. GA4 also recorded the user property `non_personalized_ads = 1`, which limits the data available for demographic reporting. If demographic data become available, they will be reported by age group and gender. Otherwise, the limitation will be documented and demographics will not be estimated from other sources.
 
 ### Geographic Location
 
-Geographic analysis will summarize recorded website activity by city and region to assess whether the website reaches Rancho Cucamonga and the broader Inland Empire. The initial snapshot does not provide verified geographic totals, so regional percentages are not reported here. Future summaries will identify the reporting period, geographic groupings, and any unknown locations. Platform-reported locations will be treated as approximate indicators of website reach rather than confirmed visitor residences.
+Geographic analysis will summarize website activity by city and region to assess whether the website reaches Rancho Cucamonga and the broader Inland Empire. Verified geographic totals have not yet been exported, so regional percentages are not reported here. Platform-reported locations will be treated as approximate indicators of reach rather than confirmed visitor residences.
 
 ### Traffic Sources
 
-@tbl-sources summarizes recorded sessions by source and medium during the initial reporting window. Instagram accounted for the largest share, followed by Google organic search and direct traffic.
+@tbl-sources summarizes sessions by GA4's default channel group.
 
-| Source / Medium | Sessions | Share | Engagement Rate | Avg. Engagement Time |
-|---|---:|---:|---:|---:|
-| Instagram (ig / social) | 472 | 52.33% | 76.06% | 26s |
-| Google (organic) | 198 | 21.95% | 68.18% | 56s |
-| Direct | 182 | 20.18% | 57.14% | 39s |
-| Facebook (referral) | 9 | 1.00% | 88.89% | 48s |
-| Linktree (referral) | 7 | 0.78% | 57.14% | 32s |
-| Other sources (13 sources) | 34 | 3.77% | — | — |
-| **Total** | **902** | **100%** | **70.29%** | **36s** |
+| Channel | Sessions | Share | Engagement Rate | Avg. Engagement Time | Key Events | Session Key-Event Rate |
+|---|---:|---:|---:|---:|---:|---:|
+| Organic Search | 674 | 35.81% | 68.84% | 66s | 8 | 1.04% |
+| Organic Social | 659 | 35.02% | 75.57% | 33s | 2 | 0.30% |
+| Direct | 486 | 25.82% | 54.12% | 42s | 2 | 0.41% |
+| Referral | 50 | 2.66% | 54.00% | 45s | 3 | 2.00% |
+| AI Assistant | 7 | 0.37% | 85.71% | 59s | 1 | 14.29% |
+| Unassigned | 4 | 0.21% | 0.00% | 7s | 0 | 0.00% |
+| Paid Search | 2 | 0.11% | 0.00% | 0s | 0 | 0.00% |
+| **Total** | **1,882** | **100%** | **66.84%** | **47s** | **16** | **0.85%** |
 
-: Sessions by traffic source, October 8–15, 2026 {#tbl-sources}
+: Sessions by default channel group, October 8 – November 29, 2026 {#tbl-sources}
 
-Organic search from Google, Yahoo, and Bing together accounted for 206 sessions (22.84%). Instagram visitors were highly engaged by GA4's definition, but they spent less time on the site than Google visitors (26 seconds compared with 56 seconds). This suggests that social visitors browse quickly, while search visitors arrive with a more specific need. Smaller referral sources included Loma Linda University's Tevera internship platform, ieautism.org, and iecn.com. These point to existing community and educational partners, which are relevant to AO1's link building and AO4's community partnerships.
+Organic search and organic social together produced about 71% of sessions, but they play different roles. During the first week, organic social (mainly Instagram) produced just over half of all sessions. Over the full period, organic search slightly overtook it. Social visitors met GA4's engagement criteria most often (75.57%) but spent about half as long on the site as search visitors (33 seconds compared with 66 seconds). Search visitors also produced key events at roughly three times the rate of social visitors (1.04% compared with 0.30%). This suggests that social visitors browse quickly, while search visitors arrive with a more specific need. These differences are associations based on small key-event counts, not evidence that one channel causes more inquiries.
 
-No sessions were tagged with UTM campaign parameters during this period. All traffic was grouped under GA4's default referral, organic, and direct campaign values. This confirms the need for the UTM conventions planned in AO2 and AO4.
+Two small channels need attention. The 2 Paid Search sessions occurred before any Google Ad Grants campaign launched, so their origin will be reviewed rather than treated as AO3 results. The 7 sessions from AI Assistant referrals are a reminder that generative search is becoming a separate route to the website. No sessions carried campaign UTM parameters, which confirms the need for the UTM conventions planned in AO2 and AO4.
 
-**Device category.** Visitors were overwhelmingly mobile: 669 active users (87.57%) used mobile devices, 88 (11.52%) used desktop, and 8 (1.05%) used tablets. Mobile users had a higher engagement rate (71.88%) than desktop users (61.86%), but desktop users spent more time engaged on average (1 minute 19 seconds compared with 38 seconds). Because most visitors use phones, mobile usability is a priority for AO1's website improvements, AO3's landing pages, and AO4's donation page.
+**Device category.** Of 1,481 active users, 1,128 (76.16%) used mobile devices, 344 (23.23%) used desktop, and 9 (0.61%) used tablets. iOS was the most common operating system (901 users). The mobile share is lower than in the first week, when it was close to 88%. Mobile still accounts for about three of every four visitors, so mobile usability remains a priority for AO1's website improvements, AO3's landing pages, and AO4's donation page.
 
 **Top pages.** @tbl-pages shows the most-viewed pages.
 
-| Page | Views | Share of Views | Active Users |
-|---|---:|---:|---:|
-| Home | 844 | 50.42% | 712 |
-| Community Events | 237 | 14.16% | 161 |
-| About | 94 | 5.62% | 82 |
-| Our Services | 86 | 5.14% | 66 |
-| Contact | 84 | 5.02% | 72 |
-| Volunteer | 71 | 4.24% | 49 |
-| Individual, Couples, & Family Therapy | 63 | 3.76% | 46 |
-| Meet the Team | 39 | 2.33% | 34 |
-| Healing on the Move | 27 | 1.61% | 23 |
-| Regional Center Services | 27 | 1.61% | 22 |
+| Page | Views | Share of Views | Active Users | Avg. Engagement Time per User | Key Events |
+|---|---:|---:|---:|---:|---:|
+| Home | 1,714 | 43.69% | 1,322 | 17s | 9 |
+| Community Events | 492 | 12.54% | 302 | 46s | 0 |
+| Our Mental Health Services | 255 | 6.50% | 182 | 38s | 0 |
+| Volunteer | 207 | 5.28% | 129 | 65s | 0 |
+| About | 205 | 5.23% | 162 | 34s | 0 |
+| Individual, Couples, & Family Therapy | 189 | 4.82% | 134 | 38s | 0 |
+| Contact | 160 | 4.08% | 125 | 22s | 6 |
+| Meet the Team | 137 | 3.49% | 106 | 57s | 0 |
+| Regional Center Services | 101 | 2.57% | 80 | 54s | 0 |
+| FAQ | 90 | 2.29% | 70 | 70s | 0 |
 
-: Most-viewed pages, October 8–15, 2026 (top 10 of 21) {#tbl-pages}
+: Most-viewed pages, October 8 – November 29, 2026 (top 10 of 23) {#tbl-pages}
 
-The homepage accounted for approximately half of recorded page views, while Community Events was the second most-viewed page. These patterns identify pages to prioritize for further review, but page views and average engagement time alone do not establish whether visitors found the information they needed or left prematurely. The donation page did not appear among the ten most-viewed pages in this snapshot. Further analysis will examine donation-link visibility, navigation paths, and validated click activity before recommending changes.
+The homepage accounted for about 44% of page views but held visitors for only 17 seconds per user, while the Volunteer and FAQ pages held them for over a minute. The two donation pages, `/donations` (18 views) and `/donate` (8 views), together received 26 views, about 0.66% of all page views. Donations are the client's primary website outcome, yet the donation pages are among the least visited on the site, and having two separate donation URLs may split traffic and confuse visitors. These findings point to donation visibility and navigation as a priority for AO1 and AO4.
 
 ### Product Usage Variables
 
 For Wellness Ranch, product usage refers to visitor actions connected to its services and mission:
 
-- **Service interest:** views of service and program pages (Our Services, Individual, Couples, & Family Therapy, Regional Center Services, Healing on the Move).
-- **Inquiries:** contact page views (84) and validated contact-form submissions (`generate_lead`), which recorded 0 key events in the snapshot outside of team testing.
-- **Donations:** donation-page sessions, donation-button clicks, and completed donations, which are not yet measurable because no donation event has been set up.
-- **Community involvement:** Community Events (237 views) and Volunteer (71 views) page activity.
+- **Service interest:** 1,105 combined views across service and program pages, led by Our Mental Health Services (255) and Individual, Couples, & Family Therapy (189).
+- **Inquiries:** 160 Contact page views, 45 `form_start` events, and 43 `generate_lead` events. GA4 reports only 16 key events across the site, 9 of them on the homepage and 6 on the Contact page. Because `generate_lead` is nearly as frequent as `form_start`, and only 1 `form_submit` event was recorded, AO2 will confirm when `generate_lead` was designated as a key event, how many events came from team testing, and whether the event fires only after a successful submission (RQ2.1). Until then, these counts will not be reported as validated inquiries.
+- **Donations:** 26 donation-page views and 1 `donate_click` event. Completed donations occur on external platforms and are not visible in GA4. They will be taken from platform records where available.
+- **Community involvement:** 492 Community Events views and 207 Volunteer views, making community activity the most-viewed content after the homepage.
 
-The lack of recorded inquiries and donations during this short window does not mean these actions are not happening. Tracking had just started, and donations may be completed on an external platform. These gaps will be addressed through AO2's measurement setup before the full baseline is finalized.
+These counts describe recorded activity, not confirmed organizational outcomes. They will be revised as AO2's validation work is completed.
 
 ## Measures
 
