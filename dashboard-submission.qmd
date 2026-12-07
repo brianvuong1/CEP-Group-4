@@ -1,0 +1,230 @@
+---
+title: "Analytics Dashboard Submission"
+subtitle: "Analytics Mart v1 Performance Review"
+author: "Group 4"
+date: "2026-12-07"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    theme: cosmo
+    embed-resources: true
+---
+
+# Deliverable 1 — Dashboard Link
+
+[Paste shareable dashboard link here]
+
+The dashboard is based on Analytics Mart v1 and covers **November 7–December 6, 2026**.
+
+# Deliverable 2 — Dashboard Requirements Checklist
+
+## Controls and Filters
+
+- [x] Date range control: November 7–December 6, 2026
+- [ ] Channel filter: verify or add before submission
+- [ ] Device filter: verify or add before submission
+- [ ] Optional filters: campaign, page path, or geography
+
+## Core KPI Scorecards
+
+| KPI | Value | Definition |
+|---|---:|---|
+| Sessions | 347 | Total recorded sessions |
+| Total users | 282 | Total users in the selected date range |
+| Engagement rate | 56.48% | Engaged sessions divided by sessions |
+| Contact leads | 2 | Recorded contact-form lead events |
+| Email sign-ups | 2 | Recorded email sign-up events |
+| Booking clicks | 43 | Recorded booking-link click events |
+| Eventbrite clicks | 1 | Recorded Eventbrite-link click event |
+| Donate clicks | No data | No recorded GoFundMe click events |
+| Donate click rate | No data | Donate clicks divided by sessions |
+
+## Calculated Fields
+
+The dashboard uses the following calculated fields:
+
+- **Engagement rate** = Engaged sessions / Sessions
+- **Donate click rate** = Donate clicks / Sessions
+- **Organic search CTR** = Search clicks / Search impressions
+
+## Google Search Console Metrics
+
+| Metric | Value |
+|---|---:|
+| Clicks | 217 |
+| Impressions | 3,154 |
+| Site CTR | 6.88% |
+| Average position | 8.54 |
+
+## Driver Charts and Diagnostic Tables
+
+### 1. Daily Users Trend
+
+This chart shows changes in traffic over time. Daily users ranged from 1 to 56, with the highest value occurring on November 7 and another notable peak of 28 users on December 2.
+
+### 2. Weekly Users and Sessions
+
+This chart shows whether traffic is growing and whether users are generating multiple sessions. Sessions increased from 16 during the week of November 16 to 147 during the week of November 30.
+
+### 3. Acquisition Channel Performance
+
+This chart compares sessions and engagement rate by channel. Organic Search and Direct generated the most sessions, while Referral and AI Assistant showed higher engagement rates despite lower volume.
+
+### 4. Device Mix
+
+Mobile represented approximately 60.1% of users, desktop represented approximately 39.7%, and tablet contributed a negligible share. This indicates that mobile usability should remain a priority.
+
+### 5. Most-Viewed Pages
+
+The homepage was the most-viewed page with 271 views. Other high-traffic pages included Our Services, Meet the Team, Regional Center Services, and therapy-related pages.
+
+### 6. Organic Google Search Performance
+
+The dashboard displays search clicks over time and the highest-volume queries. “Wellness ranch therapy” generated the most clicks, with 48 clicks and 86 impressions.
+
+### 7. Lead-Source Table
+
+The lead-source table shows where sign-ups and contact leads originated. Direct generated 2 events, while Organic Search generated 2 events, for 4 total recorded events.
+
+## Notes Panel: Definitions, Caveats, and Known Issues
+
+- Counts represent events, not unique people.
+- Donate clicks represent clicks to GoFundMe, not completed donations.
+- Donate click rate is calculated as donate clicks divided by sessions.
+- Test events from November 6 are included in the source data.
+- A traffic spike occurred on October 9 from an Instagram post linking to the homepage; this date is outside the selected dashboard range.
+- Near-zero organic clicks from October 16–24 appear to reflect a Google Search Console reporting gap. GA4 continued recording organic visits during that period.
+- The dashboard reports only two contact leads and two email sign-ups, so conversion conclusions should be treated cautiously.
+- “No data” for donate clicks means no matching events were recorded; it does not prove that no donations occurred.
+- Search Console metrics and GA4 metrics come from different systems and should not be interpreted as directly equivalent.
+
+## Stakeholder Summary
+
+The north-star indicators are **sessions, total users, engagement rate, contact leads, email sign-ups, and booking clicks**.
+
+The site received 347 sessions and 282 users during the selected period, with an engagement rate of 56.48%. Booking clicks were the strongest tracked action at 43, while contact leads and email sign-ups were limited to two each.
+
+Organic Search and Direct were the primary traffic sources. The homepage attracted the most views, while services and therapy pages also performed strongly. Mobile accounted for most users, making mobile experience and conversion-path usability important priorities.
+
+Google Search performance was healthy overall, with 217 clicks, 3,154 impressions, a 6.88% CTR, and an average position of 8.54. However, reporting gaps limit interpretation for part of the period.
+
+# Deliverable 3 — Screenshot Tour
+
+The screenshots below document the dashboard structure, key stakeholder questions, and the distinction between north-star KPIs and diagnostic metrics.
+
+## Screenshot 1 — KPI Overview and Date Range
+
+![Dashboard KPI overview showing the date range, sessions, total users, engagement rate, contact leads, email sign-ups, booking clicks, and Eventbrite clicks.](looker_studio_screenshots/ls1.png)
+
+**What this section answers:**  
+How much traffic and engagement did the site receive, and how many tracked actions occurred during the selected period?
+
+**How stakeholders should use it:**  
+Start here for a high-level performance read. Compare sessions and users with engagement rate, then review booking clicks, contact leads, and email sign-ups to determine whether traffic produced meaningful actions.
+
+**North-star metrics:** Sessions, total users, engagement rate, contact leads, email sign-ups, and booking clicks.
+
+**Diagnostic metrics:** Eventbrite clicks and donate clicks.
+
+**Important caveat:** Donate clicks show “No data.” This means no matching click events were recorded; it does not prove that no donations occurred.
+
+## Screenshot 2 — Daily Users, Acquisition Channels, and Device Mix
+
+![Dashboard trends showing daily users, acquisition channels, engagement rate, and device mix.](looker_studio_screenshots/ls2.png)
+
+**What this section answers:**  
+When did traffic increase or decrease, which channels generated visits, and what devices did visitors use?
+
+**How stakeholders should use it:**  
+Use the daily-user trend to identify spikes and low-traffic periods. Compare channel volume with engagement rate instead of evaluating channels by traffic alone. Use the device chart to prioritize responsive design and mobile usability.
+
+**Key observations:**
+
+- Organic Search and Direct generated the most sessions.
+- Referral and AI Assistant had lower volume but relatively strong engagement.
+- Mobile represented approximately 60.1% of users.
+- Desktop represented approximately 39.7% of users.
+- Tablet usage was negligible.
+
+## Screenshot 3 — Most-Viewed Pages and Lead Sources
+
+![Dashboard tables showing the most-viewed pages and the channels associated with sign-ups and contact leads.](looker_studio_screenshots/ls3.png)
+
+**What this section answers:**  
+Which pages attract the most attention, and which channels are associated with measurable lead events?
+
+**How stakeholders should use it:**  
+Use the page table to prioritize content improvements and calls to action. Use the lead-source table to identify which acquisition channels are producing contact and sign-up events.
+
+**Key observations:**
+
+- The homepage was the most-viewed page with 271 views.
+- Services, team, regional center, and therapy pages were also frequently viewed.
+- Direct generated 2 recorded events.
+- Organic Search generated 2 recorded events.
+- Total recorded sign-up and contact events were 4.
+
+## Screenshot 4 — Traffic Trend and Channel Performance
+
+![Dashboard showing the daily user trend, acquisition-channel performance, and device distribution.](looker_studio_screenshots/ls5.png)
+
+**What this section answers:**  
+Is traffic stable over time, and are increases driven by particular channels or periods?
+
+**How stakeholders should use it:**  
+Use this view to distinguish a one-day spike from sustained growth. The trend can also be compared with campaign activity, content publishing, or referral activity.
+
+**Key observations:**
+
+- Daily users ranged from 1 to 56.
+- The highest value shown was 56 users on November 7.
+- Another notable peak was 28 users on December 2.
+- Weekly sessions increased toward the end of the reporting period.
+
+## Screenshot 5 — Detailed Page and Lead-Source View
+
+![Detailed dashboard view showing most-viewed pages and the origin of sign-up and contact-lead events.](looker_studio_screenshots/ls6.png)
+
+**What this section answers:**  
+Which pages combine traffic with engagement, and how much measurable demand is being generated?
+
+**How stakeholders should use it:**  
+Look beyond page views alone. Pages with high views but lower engagement may need stronger calls to action, clearer navigation, or better alignment with visitor intent.
+
+**Diagnostic interpretation:**
+
+- The homepage has the greatest reach but a lower engagement rate than several service pages.
+- Several service and therapy pages show high engagement rates despite lower view counts.
+- These pages may attract more qualified or interested visitors.
+- Lead volume remains small, so conversion conclusions should be treated cautiously.
+
+## Screenshot 6 — Organic Google Search Performance
+
+![Organic Google Search section showing clicks, impressions, site CTR, average position, click trends, and top search queries.](looker_studio_screenshots/ls8.png)
+
+**What this section answers:**  
+How visible is the site in Google Search, and which queries are generating clicks?
+
+**How stakeholders should use it:**  
+Use the KPI cards to monitor search visibility. Use the query table to identify content opportunities and prioritize pages that can improve rankings or click-through rates.
+
+**Key observations:**
+
+- Clicks: 217
+- Impressions: 3,154
+- Site CTR: 6.88%
+- Average position: 8.54
+- “Wellness ranch therapy” was the top query by clicks, with 48 clicks and 86 impressions.
+
+**Diagnostic caveat:**  
+Google Search Console and GA4 measure different parts of the visitor journey. Search Console clicks should therefore be interpreted alongside, rather than directly equated with, GA4 organic sessions.
+
+# Recommended Stakeholder Takeaways
+
+1. Continue improving and monitoring the mobile experience because mobile accounts for the majority of users.
+2. Strengthen conversion paths on the homepage and high-traffic service pages.
+3. Investigate why traffic is increasing while recorded contact leads and email sign-ups remain low.
+4. Continue developing content around high-performing search terms such as “wellness ranch therapy.”
+5. Validate donate-click tracking before using donation performance as a KPI.
