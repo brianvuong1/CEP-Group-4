@@ -14,7 +14,9 @@ format:
 
 # Deliverable 1 — Dashboard Link
 
-[Paste shareable dashboard link here]
+
+[Open the Looker Studio dashboard](https://datastudio.google.com/reporting/975f432b-f40f-41d3-abf7-072f4626d381/page/EkoCG)
+
 
 The dashboard is based on Analytics Mart v1 and covers **November 7–December 6, 2026**.
 
